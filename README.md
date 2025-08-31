@@ -1,46 +1,163 @@
-# Getting Started with Create React App
+# Hanz Valdez - Portfolio Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive portfolio website showcasing my software development journey and projects completed during my Full Stack Web Development program at Red River College Polytech.
 
-## Available Scripts
+## 🚀 Quick Start with Docker
 
-In the project directory, you can run:
+To run the portfolio website in a Docker container on localhost:5575:
 
-### `npm start`
+### Prerequisites
+- Docker installed on your system
+- Docker daemon running
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### Build and Run Container
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+1. **Build the Docker image:**
+   ```bash
+   docker build -t valdez_hanz_coding_assignment14 .
+   ```
 
-### `npm test`
+2. **Run the container:**
+   ```bash
+   docker run -d --name valdez_hanz_coding_assignment14 -p 5575:5575 valdez_hanz_coding_assignment14
+   ```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+3. **Access the website:**
+   Open your browser and navigate to: [http://localhost:5575](http://localhost:5575) or [http://127.0.0.1:5575](http://127.0.0.1:5575)
 
-### `npm run build`
+### Container Management
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Stop the container:**
+  ```bash
+  docker stop valdez_hanz_coding_assignment14
+  ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Start the container:**
+  ```bash
+  docker start valdez_hanz_coding_assignment14
+  ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **Remove the container:**
+  ```bash
+  docker rm valdez_hanz_coding_assignment14
+  ```
 
-### `npm run eject`
+- **Remove the image:**
+  ```bash
+  docker rmi valdez_hanz_coding_assignment14
+  ```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## 🛠️ Development Setup
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+If you want to run the project locally for development:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### Prerequisites
+- Node.js (version 18 or higher)
+- npm or yarn package manager
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+### Installation
 
-## Learn More
+1. **Clone and navigate to the project:**
+   ```bash
+   cd valdez_hanz_final_site
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3. **Start development server:**
+   ```bash
+   npm start
+   ```
+
+4. **Open development site:**
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+### Available Scripts
+
+- `npm start` - Runs the app in development mode
+- `npm test` - Launches the test runner
+- `npm run build` - Builds the app for production
+- `npm run eject` - Ejects from Create React App (irreversible)
+
+## 📁 Project Structure
+
+```
+valdez_hanz_final_site/
+├── public/                 # Static assets
+├── src/
+│   ├── components/        # React components
+│   │   ├── Header/       # Navigation header
+│   │   ├── Hero/         # Landing section
+│   │   ├── About/        # About me section
+│   │   ├── Projects/     # Project showcase
+│   │   ├── Skills/       # Skills and technologies
+│   │   ├── Resources/    # Learning resources
+│   │   ├── DevSetup/     # Development environment
+│   │   └── Footer/       # Site footer
+│   ├── App.tsx           # Main app component
+│   ├── App.css           # Global styles
+│   └── index.tsx         # React entry point
+├── Dockerfile            # Docker configuration
+├── package.json          # Dependencies and scripts
+└── README.md            # This file
+```
+
+## 🎨 Features
+
+- **Responsive Design** - Works on desktop, tablet, and mobile devices
+- **Modern UI** - Clean, professional design with smooth animations
+- **Project Showcase** - Highlights coursework and personal projects
+- **Skills Overview** - Interactive skills section with progress indicators
+- **Resource Library** - Curated learning resources and tools
+- **Developer Setup** - Complete development environment details
+- **Docker Support** - Easy deployment with Docker containerization
+
+## 💻 Technologies Used
+
+- **Frontend:** React 18, TypeScript, CSS3
+- **Build Tool:** Create React App
+- **Containerization:** Docker with Nginx
+- **Deployment:** Production-optimized build
+
+## 🎯 Assignment Requirements
+
+This portfolio satisfies the following assignment criteria:
+
+- ✅ **Dockerized React App** - Production build hosted in Docker container
+- ✅ **Container Name** - `valdez_hanz_coding_assignment14`
+- ✅ **Working Directory** - `/valdez_hanz_final_site`
+- ✅ **Port Configuration** - Accessible on localhost:5575
+- ✅ **Portfolio Sections:**
+  - Basic information and introduction
+  - Work/Project showcase with descriptions, images, and tech stacks
+  - Skills section with languages/frameworks and tools
+  - Resources with curated learning materials
+  - Developer setup with VS Code, terminal, and font preferences
+
+## 🔧 Docker Configuration
+
+The Dockerfile uses a multi-stage build process:
+
+1. **Build Stage** - Uses Node.js Alpine to build the React application
+2. **Production Stage** - Uses Nginx Alpine to serve the static files
+3. **Optimization** - Includes gzip compression and security headers
+4. **Health Check** - Monitors container health status
+
+## 📝 Notes
+
+- The container runs on port 5575 as specified in the assignment requirements
+- All coursework and projects from the RRC program are showcased
+- The design is inspired by modern portfolio websites with a focus on clean aesthetics
+- Built with accessibility and performance best practices in mind
+
+---
+
+**Author:** Hanz Valdez
+**Program:** Full Stack Web Development
+**Institution:** Red River College Polytech
+**Course:** WEBD-3012 Business Systems Build and Testing
+**Assignment:** Coding Assignment 14 - Portfolio
+# developerportfolio
